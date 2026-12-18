@@ -276,3 +276,8 @@ footer.fixed-bottom {
   padding-left: 0;
   list-style: none;
 }
+
+// One line above the footer, not two: drop the theme's full-width border
+footer.sticky-bottom {
+  border-top: 0 !important;
+}

@@ -4,19 +4,9 @@ title: about
 permalink: /
 subtitle:
 
-profile:
- align: right
- image: prof_pic.jpg
- image_circular: false
- image_size: 300px # Increased image size
- more_info: >
-   <p></p>
-   <p></p>
-   <p></p>
-
 news: true
 selected_papers: true
 social: true
 ---
 
-I am an Assistant Professor of Digital History & AI at the University of Amsterdam. I study how visual media have shaped public understanding of the world. My work sits at the intersection of media history, environmental history, and the computational humanities: I use multimodal AI to analyze large historical image collections at a scale that was previously impossible. I am currently using AI to analyze colonial aerial photographs and maps of Indonesia to reconstruct how land was used and transformed under Dutch colonialism.
+I'm Assistant Professor of Digital History and AI at the University of Amsterdam. My research combines visual history, environmental history and the computational humanities. I develop machine learning and other digital methods to analyse large historical image collections, from illustrated newspapers and early colour photographs to colonial aerial photographs and maps. I use these methods to ask how images shaped people's view of the world and what they show us about the past. I also examine what these new tools make visible, what they hide, and what they mean for how we write history.
