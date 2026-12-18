@@ -88,11 +88,9 @@ let transTheme = () => {
 };
 
 let initTheme = (theme) => {
+  // Start in dark mode unless the visitor has chosen light with the toggle.
   if (theme == null || theme == "null") {
-    const userPref = window.matchMedia;
-    if (userPref && userPref("(prefers-color-scheme: dark)").matches) {
-      theme = "dark";
-    }
+    theme = "dark";
   }
 
   setTheme(theme);
