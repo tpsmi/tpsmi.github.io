@@ -10,6 +10,8 @@ on:
       - master
       - main
   workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"   # every Monday, 06:00 UTC
 
 permissions:
   contents: write
@@ -31,6 +33,10 @@ jobs:
         uses: actions/setup-node@v3
         with:
           node-version: '20'  # Ensures Node.js 20 is used
+      
+      - name: Add new publications from ORCID 📚
+        continue-on-error: true
+        run: python3 bin/orcid_sync.py
 
       - name: Install and Build 🔧
         run: |
