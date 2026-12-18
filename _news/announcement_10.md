@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Online meeting - using ML to extract images from periodicals and newspaper
+title: Online meeting on extracting images from newspapers
 date: 2024-01-27 07:59:00-0400
 inline: false
 related_posts: false

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Paper published in the proceedings of Computational Humanities Research 2023
+title: Paper at CHR 2023
 date: 2023-11-23 07:59:00-0400
 inline: false
 related_posts: false

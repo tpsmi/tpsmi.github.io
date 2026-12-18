@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Review of Digitised Newspapers – A New Eldorado for Historians? (2023) published in Media History
+title: Review of Digitised Newspapers – A New Eldorado for Historians?
 date: 2023-12-01 07:59:00-0400
 inline: false
 related_posts: false

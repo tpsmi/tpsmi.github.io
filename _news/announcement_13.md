@@ -1,6 +1,6 @@
 ---
 layout: post
-title: New article on color and visual orientalism published in Nature's Humanities and Social Sciences Communications
+title: Article on color and visual orientalism
 date: 2024-10-16 07:59:00-0400
 inline: false
 related_posts: false

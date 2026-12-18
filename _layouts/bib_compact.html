@@ -1,0 +1,11 @@
+---
+---
+{%- assign venue = entry.journal | default: entry.booktitle | default: entry.publisher -%}
+{%- if entry.doi -%}{%- assign link = entry.doi | prepend: "https://doi.org/" -%}{%- elsif entry.url -%}{%- assign link = entry.url -%}{%- else -%}{%- assign link = "/publications/" | relative_url -%}{%- endif -%}
+<div class="pub-compact">
+  <a href="{{ link }}">{{ entry.title }}</a>
+  <div class="pub-meta">
+    {%- for author in entry.author_array -%}{{ author.last }}{%- unless forloop.last -%}{%- if forloop.rindex == 2 %} &amp; {% else %}, {% endif -%}{%- endunless -%}{%- endfor -%}
+    {%- if venue %} · {{ venue }}{% endif %} · {{ entry.year }}
+  </div>
+</div>

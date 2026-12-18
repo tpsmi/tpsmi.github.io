@@ -1,6 +1,6 @@
 ---
 layout: post
-title: New book chapter on Generative AI and the visual memory of protest
+title: Chapter on generative AI and the visual memory of protest
 date: 2025-01-10 07:59:00-0400
 inline: false
 related_posts: false

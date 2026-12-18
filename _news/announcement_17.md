@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Open-access and AI-powered dataset of 72,000 illustrations from the Illustrated London News (1842-1890)
+title: Dataset of 72,000 illustrations from the Illustrated London News
 date: 2025-01-05 07:59:00-0400
 inline: false
 related_posts: false

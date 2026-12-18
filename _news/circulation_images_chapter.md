@@ -1,6 +1,6 @@
 ---
 layout: post
-title: New Chapter on the Circulation of Images in Periodicals
+title: Chapter on the circulation of images in periodicals
 date: 2026-12-15 10:00:00+0100
 inline: false
 related_posts: false

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Article "Distant reading 940,000 online circulations of 26 iconic photographs" published in New Media & Society
+title: Article on 940,000 online circulations of iconic photographs
 date: 2023-10-18 16:11:00-0400
 inline: false
 related_posts: false

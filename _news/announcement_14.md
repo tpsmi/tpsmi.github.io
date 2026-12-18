@@ -1,6 +1,6 @@
 ---
 layout: post
-title: New article on 'imagined geography' of the magic lantern published in the Journal of Historical Geography
+title: Article on the imagined geography of the magic lantern
 date: 2024-11-19 07:59:00-0400
 inline: false
 related_posts: false

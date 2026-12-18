@@ -1,4 +1,4 @@
 
-          <div class="publications">
-            {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true]* %}
+          <div class="publications selected-pubs">
+            {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true]* --template bib_compact --group_by none %}
           </div>

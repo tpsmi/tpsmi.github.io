@@ -1,6 +1,6 @@
 ---
 layout: post
-title: New article on ChatGPT and memory in Memory Studies Review
+title: Article on ChatGPT and memory
 date: 2024-11-19 07:59:00-0400
 inline: false
 related_posts: false

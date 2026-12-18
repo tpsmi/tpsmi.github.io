@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Keynote: Are we at a Multimodal Turn in Digital Humanities Research?"
+title: Keynote on multimodal AI in Heidelberg
 date: 2026-11-27 14:00:00+0100
 inline: false
 related_posts: false

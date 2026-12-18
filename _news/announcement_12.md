@@ -1,6 +1,6 @@
 ---
 layout: post
-title: New article on historical color photography and multimodal ML published in Visual Studies
+title: Article on the Kahn collection and multimodal AI
 date: 2024-08-25 07:59:00-0400
 inline: false
 related_posts: false

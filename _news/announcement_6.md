@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Starting today as Assistant Professor of Digital History and AI at the University of Amsterdam
+title: Starting as Assistant Professor at the University of Amsterdam
 date: 2023-10-31 07:59:00-0400
 inline: false
 related_posts: false

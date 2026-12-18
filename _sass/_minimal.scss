@@ -222,3 +222,57 @@ footer.fixed-bottom {
     padding-top: 1rem;
   }
 }
+
+// Page and post titles: modest, not poster-sized
+
+.post-title {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.post-meta {
+  color: var(--global-text-color-light);
+  font-size: 13px;
+  margin-bottom: 2rem;
+}
+
+// News rows: tight, no table chrome
+
+.news table {
+  margin-bottom: 0.5rem;
+
+  th, td {
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
+    border: 0;
+  }
+}
+
+// Projects: title and one line each
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 2rem;
+
+  .project-desc {
+    color: var(--global-text-color-light);
+  }
+}
+
+// Selected publications on the homepage: title and one meta line
+
+.pub-compact {
+  margin-bottom: 1rem;
+
+  .pub-meta {
+    color: var(--global-text-color-light);
+    font-size: 14px;
+  }
+}
+
+.selected-pubs ol.bibliography {
+  padding-left: 0;
+  list-style: none;
+}

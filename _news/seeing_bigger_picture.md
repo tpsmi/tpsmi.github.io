@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Invited Talk: Seeing the Bigger Picture – Multimodal AI and Large Photograph Collections"
+title: Invited talk on large photograph collections in Girona
 date: 2026-11-20 14:00:00+0100
 inline: false
 related_posts: false
