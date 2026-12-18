@@ -21,15 +21,15 @@ $minimal-font: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, m
 }
 
 html[data-theme='dark'] {
-  --global-bg-color: #141414;
-  --global-text-color: #e8e6e1;
-  --global-text-color-light: #a3a09a;
+  --global-bg-color: #2a2a2a;
+  --global-text-color: #e6e4df;
+  --global-text-color-light: #aaa7a1;
   --global-theme-color: #e8e6e1;
   --global-hover-color: #e8e6e1;
-  --global-divider-color: #2e2e2e;
-  --global-card-bg-color: #141414;
-  --global-footer-bg-color: #141414;
-  --global-footer-text-color: #a3a09a;
+  --global-divider-color: #3d3d3d;
+  --global-card-bg-color: #2a2a2a;
+  --global-footer-bg-color: #2a2a2a;
+  --global-footer-text-color: #aaa7a1;
   --global-footer-link-color: #e8e6e1;
 }
 
