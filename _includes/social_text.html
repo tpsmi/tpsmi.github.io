@@ -1,0 +1,8 @@
+<!-- Profile links as plain text. The email address is left out on purpose, to keep it away from spam bots. -->
+<div class="text-links">
+  {%- if site.orcid_id %}<a href="https://orcid.org/{{ site.orcid_id }}">orcid</a>{% endif -%}
+  {%- if site.scholar_userid %}<a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">google scholar</a>{% endif -%}
+  {%- if site.github_username %}<a href="https://github.com/{{ site.github_username }}">github</a>{% endif -%}
+  {%- if site.linkedin_username %}<a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">linkedin</a>{% endif -%}
+  {%- if site.mastodon_username %}<a rel="me" href="https://{{ site.mastodon_username }}">mastodon</a>{% endif -%}
+</div>

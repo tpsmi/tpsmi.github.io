@@ -1,0 +1,224 @@
+/*******************************************************************************
+ * Minimal look
+ *
+ * Loaded after the theme's own styles: one column, one monospace typeface,
+ * black underlined links, no shadows, no badges, no fixed bars.
+ ******************************************************************************/
+
+$minimal-font: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+:root {
+  --global-bg-color: #ffffff;
+  --global-text-color: #1a1a1a;
+  --global-text-color-light: #646260;
+  --global-theme-color: #1a1a1a;
+  --global-hover-color: #1a1a1a;
+  --global-divider-color: #e6e6e6;
+  --global-card-bg-color: #ffffff;
+  --global-footer-bg-color: #ffffff;
+  --global-footer-text-color: #646260;
+  --global-footer-link-color: #1a1a1a;
+}
+
+html[data-theme='dark'] {
+  --global-bg-color: #141414;
+  --global-text-color: #e8e6e1;
+  --global-text-color-light: #a3a09a;
+  --global-theme-color: #e8e6e1;
+  --global-hover-color: #e8e6e1;
+  --global-divider-color: #2e2e2e;
+  --global-card-bg-color: #141414;
+  --global-footer-bg-color: #141414;
+  --global-footer-text-color: #a3a09a;
+  --global-footer-link-color: #e8e6e1;
+}
+
+// Type
+
+body,
+h1, h2, h3, h4, h5, h6,
+.navbar, footer, .btn, .card, button, input,
+.profile .more-info {
+  font-family: $minimal-font;
+}
+
+body {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--global-text-color);
+  background-color: var(--global-bg-color);
+}
+
+.container {
+  max-width: 680px;
+}
+
+// Links: the text colour, with a thin underline
+
+a,
+a:hover,
+.navbar.navbar-light a:hover {
+  color: var(--global-text-color);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover,
+.navbar.navbar-light a:hover {
+  text-decoration-thickness: 2px;
+}
+
+// Navigation: a plain line of text links
+
+.navbar {
+  border-bottom: 0;
+  opacity: 1;
+  padding-top: 2rem;
+}
+
+.navbar.navbar-light {
+  .navbar-brand,
+  .navbar-brand.title {
+    font-weight: 500 !important;
+    text-decoration: none;
+    text-transform: lowercase;
+    font-size: 15px;
+
+    span {
+      font-weight: 500 !important;
+    }
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    font-size: 14px;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    font-weight: 500;
+    text-decoration-thickness: 2px;
+  }
+}
+
+// Section headings: small, grey, lowercase
+
+.post article h2,
+.post article h2 a {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
+  color: var(--global-text-color-light) !important;
+  text-decoration: none;
+}
+
+.post article h2 {
+  margin: 3.25rem 0 0.9rem;
+}
+
+.post-title {
+  font-weight: 500;
+}
+
+.post-description {
+  color: var(--global-text-color-light);
+}
+
+// Homepage photo: small, black and white, on the right
+
+.profile {
+  width: 112px !important;
+  margin-left: 1.75rem !important;
+  margin-bottom: 1rem;
+
+  img {
+    filter: grayscale(1);
+  }
+}
+
+// No shadows, rounded corners or cards
+
+.z-depth-1,
+.card,
+.hoverable,
+.hoverable:hover {
+  box-shadow: none !important;
+}
+
+.card {
+  border: 0;
+}
+
+.rounded {
+  border-radius: 0 !important;
+}
+
+// News: date and title on one line
+
+.news table {
+  th {
+    font-weight: 400;
+    color: var(--global-text-color-light);
+    white-space: nowrap;
+    width: 7.5rem;
+    padding-left: 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  td {
+    padding-left: 0;
+  }
+}
+
+// Publications: plain text, no coloured badges
+
+.publications {
+  h2.year,
+  h2.bibliography {
+    color: var(--global-text-color-light);
+    border-top: 0;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  ol.bibliography li .abbr abbr,
+  .badge {
+    background-color: transparent !important;
+    color: var(--global-text-color-light) !important;
+    border: 1px solid var(--global-divider-color);
+    font-weight: 400;
+  }
+
+  .links a.btn {
+    color: var(--global-text-color) !important;
+    border: 1px solid var(--global-divider-color);
+    box-shadow: none;
+  }
+}
+
+// Text links in place of icons ("elsewhere")
+
+.text-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  font-size: 14px;
+}
+
+// Footer: one quiet line at the end of the page
+
+footer.sticky-bottom,
+footer.fixed-bottom {
+  background-color: var(--global-bg-color) !important;
+  color: var(--global-text-color-light) !important;
+  font-size: 13px;
+  text-align: left;
+
+  .container {
+    border-top: 1px solid var(--global-divider-color);
+    padding-top: 1rem;
+  }
+}
